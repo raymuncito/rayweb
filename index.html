@@ -11,18 +11,18 @@
 </head>
 <body>
     <div class="maincontainer">
-    <div style="display: flex; align-items: center; gap: 8px;">
-        <h1> </h1>
-        <a href="pfp.webp" target="_blank"><img class="clicky" src="pfp.webp" height="150px"></a>
+    <div style="display: flex; align-items: center;">
+        <a href="pfp.webp" target="_blank"><img class="clicky" alt="A bengal cat named Ray" src="pfp.webp" height="150px"></a>
         <h1> @raymuncito</h1>
     </div>
-    <br>
-    test test text text
-    <br>
-    <a1>"we are html" ah formatting</a1>
-    <br>
-    <br> guh
+    <p>Ray is a cat, and a fat one at that. The Ray YOU know is not a cat, however, he is a human. According to all known laws of logic, no cat should be able to code.</p>
+    <div class="text-seperator"></div>
+    <p>Hello! I'm Ray, also known as Raymundo, Raymuncito, and formerly known as scrambled_egg3 and ThatonegamerX. (please don't call me that)</p>
+    <p>In my free time I love to code, play games, and pet my 3 cats; Ray, Cowboy, and Millie.</p>
+    <p>I have many social media accounts that you likely know me from like my <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCxOkOaKfY7zU7O0pWlxvefA/">YouTube</a>. I actually am not very active on YouTube, so don't expect too much there.</p>
+    <p style="position: relative; top: 150px">&copy; 2026 raymuncito. All rights reserved.</p>
     </div>
+    <br>
     <div class="the great sea of line breaks"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></div>
 </body>
 <style>
@@ -42,11 +42,13 @@
   }}
 
   .maincontainer {
+    gap: 8px;
+    padding: 30px;
+    padding-top: 0px;
     position: relative;
     left: 7.5vw;
     top: 5vh;
     width: 85vw;
-    justify-content: center;
     border-color: #ffebb0;
     border-radius: 15px;
     border-style: dashed;
@@ -86,11 +88,26 @@
    -webkit-text-stroke: 2px hsla(45, 100%, 50%, 0.25); /* ok i might have gotten a little help */
     animation: bgtextmove 3s linear infinite;
   }
+  p {
+    white-space: pre-wrap; /* so i can create space for the image */
+    font-family: 'Cherry Bomb One';
+    color: #fffaef;
+
+    font-size: 250%;
+   -webkit-text-stroke: 1px #ffb300;
+  }
+  a {
+    color: #ff6d6d;
+  }
   a1 {
     font-size: 125%;
   }
   .clicky:hover {
     cursor: pointer;
+  }
+  .text-seperator {
+    border-color: #ffebb0;
+    border-style: dashed;
   }
   body {
     margin: 0;
