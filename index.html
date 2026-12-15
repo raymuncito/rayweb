@@ -1,21 +1,29 @@
 <!DOCTYPE html>
+<!-- dad i learned html -->
+<!-- https://www.tiktok.com/@disneyplus/video/7632387176046677279 -->
 <html>
 <head>
-    <bgtext></bgtext><bgtext></bgtext><bgtext></bgtext>
+    <bgtext></bgtext>
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Redaction+35&family=Crimson+Pro">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Redaction+35&family=Cherry+Bomb+One">
     <meta name="darkreader-lock"> <!-- stops dark reader from making the site ugly af -->
     <script src="index.js" defer></script>
 </head>
 <body>
-    <h1>header</h1>
+    <div class="maincontainer">
+    <div style="display: flex; align-items: center; gap: 8px;">
+        <h1> </h1>
+        <a href="pfp.webp" target="_blank"><img class="clicky" src="pfp.webp" height="150px"></a>
+        <h1> @raymuncito</h1>
+    </div>
     <br>
     test test text text
     <br>
     <a1>"we are html" ah formatting</a1>
     <br>
     <br> guh
-    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </div>
+    <div class="the great sea of line breaks"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></div>
 </body>
 <style>
   @keyframes bg-move {
@@ -33,8 +41,38 @@
     left: -225px;
   }}
 
+  .maincontainer {
+    position: relative;
+    left: 7.5vw;
+    top: 5vh;
+    width: 85vw;
+    justify-content: center;
+    border-color: #ffebb0;
+    border-radius: 15px;
+    border-style: dashed;
+    background-color: rgba(255, 255, 255, 0.9); 
+    color: #000000;
+  }
+  @supports ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+  .maincontainer {
+    background-color: rgba(255, 215, 120, 0.1);
+    
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }} /* tuff frosted-glass-like look*/
+
   h1 {
+    white-space: pre-wrap; /* so i can create space for the image */
+    font-family: 'Cherry Bomb One';
+    color: #ffc12f;
+
+    background: linear-gradient(to bottom, rgb(255, 210, 110) 0%, rgb(255, 190, 35) 100%); /* ok i might have gotten a little help */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
     font-size: 500%;
+   -webkit-text-stroke: 3px hsl(45, 100%, 75%);
   }
   bgtext {
     position: absolute;
@@ -45,12 +83,14 @@
     font-weight: 50px;
     z-index: -1;
     font-style: italic;
-    border-color: azure;
-    border-radius: 5px;
+   -webkit-text-stroke: 2px hsla(45, 100%, 50%, 0.25); /* ok i might have gotten a little help */
     animation: bgtextmove 3s linear infinite;
   }
   a1 {
     font-size: 125%;
+  }
+  .clicky:hover {
+    cursor: pointer;
   }
   body {
     margin: 0;
